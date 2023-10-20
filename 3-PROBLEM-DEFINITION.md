@@ -33,7 +33,7 @@ SI.No | objectives
 ## Problem definition 1.1
 Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic  and it should of good quality.
 
-## Identified constraints
+## 3.3 Identified constraints
 SI.No | constriants
 -- | --
   |  
@@ -43,5 +43,15 @@ SI.No | constriants
 4 | cost should be under 5000
 5 | number of  motors used ( atleast 1)
 
-Problem definition 1.2
-Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic  and it should of good quality.
+## Problem definition 1.2
+Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic and it should of good quality. The time duration of winding machine for one provoded material should be
+below 3 minutes .The given material is exactly 1 meter length the cost of winding machine for its manufacturing should be below 5000 rupees and atleast one a rotating motor must be present in it.
+
+## 3.4 Establish Functions 
+
+
+
+
+
+
+
