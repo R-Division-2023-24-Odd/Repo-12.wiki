@@ -59,7 +59,9 @@ SI.No | Functions
 5 | indicating after completion
 6 | moving of rolling item in one particular direction
 
-
+## Problem definition 1.3
+Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic and it should of good quality. The time duration of winding machine for one provoded material should be
+below 3 minutes .The given material is exactly 1 meter length the cost of winding machine for its manufacturing should be below 5000 rupees and atleast one a rotating motor must be present in it.
 
 
 
