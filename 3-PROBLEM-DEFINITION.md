@@ -19,3 +19,6 @@
 14 | What kind of material it should wind? | Thin elongated metalic material |   | Yes |  
 15 | In which direction should the machine wind? | Clockwise direction |   | Yes |  
 
+## 3.2 Identifying Client's objectives
+
+
