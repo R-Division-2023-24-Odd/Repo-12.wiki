@@ -49,6 +49,17 @@ below 3 minutes .The given material is exactly 1 meter length the cost of windin
 
 ## 3.4 Establish Functions 
 
+SI.No | Functions
+-- | --
+  |  
+1 | spinning
+2 | rolling
+3 | shaping the winded material
+4 | holding the winded coil
+5 | indicating after completion
+6 | moving of rolling item in one particular direction
+
+
 
 
 
