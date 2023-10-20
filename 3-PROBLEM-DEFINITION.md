@@ -22,13 +22,6 @@
 ## 3.2 Identifying Client's objectives 
 
 
-1 | machine should be in compact in space
--- | --
-2 | light weighted
-3 | asthetically pleasing colour
-4 | semi automatic machine
-5 | it should wind tightly
-
 ## Problem definition 1.1
 Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic  and it should of good quality.
 
