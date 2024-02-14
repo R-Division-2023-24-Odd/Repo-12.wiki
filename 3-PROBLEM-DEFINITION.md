@@ -15,9 +15,7 @@
 10 | Should the machine be automatic or manual? | Semi automatic | Yes |   |  
 11 | What should be the limit of budget to prepare the winding machine? | Below 5000 |   |   | Yes
 12 | What should be the limit for number of turns in winding? | Atleast 100 |   |   | Yes
-13 | Do you need machine after its completion should indicate with sound or light? | Both sound and light |   | Yes |  
-14 | What kind of material it should wind? | Thin elongated metalic material |   | Yes |  
-15 | In which direction should the machine wind? | Clockwise direction |   | Yes |  
+14 | What kind of material it should wind? | Thin elongated metalic material |   | Yes |    
 
 ## 3.2 Identifying Client's objectives 
 
@@ -56,8 +54,6 @@ SI.No | Functions
 2 | rolling
 3 | shaping the winded material
 4 | holding the winded coil
-5 | indicating after completion
-6 | moving of rolling item in one particular direction
 
 ## Problem definition 1.3
 Design a winding machine which is compact in space and light in weight with asthetically pleasing colour. It has the capacity to tightly wind given   material winding machine should semi automatic and it should of good quality. The time duration of winding machine for one provoded material should be
